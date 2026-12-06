@@ -1,8 +1,8 @@
-data "aws_caller_identity" "current_user" {
-}
+# data "aws_caller_identity" "current_user" {
+# }
 
 resource "aws_s3_bucket" "terraform_state" {
-  bucket = "${var.project_name}-tfstate-${data.aws_caller_identity.current_user.account_id}-${var.region_name}"
+  bucket = "${var.project_name}-tfstate-${var.region_name}"
   lifecycle {
     prevent_destroy = true
   }
