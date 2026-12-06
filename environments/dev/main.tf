@@ -1,5 +1,5 @@
-data "aws_caller_identity" "current_user" {
-}
+# data "aws_caller_identity" "current_user" {
+# }
 
 module "novapay_network" {
   source = "../../modules/network"
