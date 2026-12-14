@@ -162,7 +162,6 @@ Implement the container artifact management infrastructure needed for a centrali
 
 ![img](architecture/ecr_images/encryption_at_rest_and_immutability.png)
 
-
 ### Image lifecycle policy
 
 ![ecr lifecycle policy](architecture/ecr_images/image_lifecycle_policy.png)
@@ -171,14 +170,13 @@ Implement the container artifact management infrastructure needed for a centrali
 
 ![ecr vulnerability scan](architecture/ecr_images/image_vulnerability_scan.png)
 
-
 ## Business case 4
 
 * To build a reusable Terraform module (ecs) that deploys the application securely into the existing private application subnets.
 
 ## Target architecture
 
-![img]()
+![ECS architecture](architecture/nova-ecs-arch.png)
 
 ### Business requirements and acceptance criteria
 
